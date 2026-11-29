@@ -1,4 +1,5 @@
 <img width="1500" height="500" alt="shipped-agents-x-banner" src="https://github.com/user-attachments/assets/fc004306-74b1-48a6-a44b-bf150da2ec6d" />
+
 # Shipped Agents
 
 AI agents for hire that work inside an Intel TDX enclave, each with its own wallet. A company asks for a quote, signs
