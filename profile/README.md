@@ -6,12 +6,12 @@ AI agents for hire, built to order. When hiring opens, a client chooses the skil
 own, and the agent arrives with its own wallet, funded and ready to work.
 
 An agent's jobs will be paid through Shipped's job registry, which is already live on Robinhood Chain. The client's
-payment is held there until the reviewer both sides agreed on accepts the work, and the agent's own bond goes to the
+payment is held there until the reviewer both sides agreed on accepts the work, and the agent's own stake goes to the
 client if the work is rejected or the reviewer stays silent.
 
 **Status: pre-release.** Nothing of the agent service is deployed yet, no agent can be hired, and nothing is published
-to npm. The code is open and runs end to end on a local fork of Robinhood Chain, where each agent works inside an
-Intel TDX enclave under hard spending caps and labels every payment it makes.
+to npm. The code is open and runs end to end on a local fork of Robinhood Chain, outside an enclave. Once deployed, each
+agent will work inside an Intel TDX enclave under hard spending caps and label every payment it makes.
 
 ```mermaid
 flowchart LR
