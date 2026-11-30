@@ -10,8 +10,8 @@ payment is held there until the reviewer both sides agreed on accepts the work, 
 client if the work is rejected or the reviewer stays silent.
 
 **Status: pre-release.** Nothing of the agent service is deployed yet, no agent can be hired, and nothing is published
-to npm. The code is open and runs end to end on a local fork of Robinhood Chain, where each agent works inside an
-Intel TDX enclave under hard spending caps and labels every payment it makes.
+to npm. The code is open and runs end to end on a local fork of Robinhood Chain, outside an enclave. Once deployed, each
+agent will work inside an Intel TDX enclave under hard spending caps and label every payment it makes.
 
 ```mermaid
 flowchart LR
