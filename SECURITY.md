@@ -10,8 +10,8 @@ Report privately. Do not open a public issue, discussion or pull request for a v
   vulnerability").
 - **Email:** contact@shippedagents.com, with "Security" in the subject.
 
-Please include the repository and commit, what an attacker can do and what they need first, the steps to reproduce
-it, and anything you know about a fix.
+Please include the repository and commit, what someone could do with the flaw and what they would need first, the
+steps to reproduce it, and anything you know about a fix.
 
 ## What to expect
 
