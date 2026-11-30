@@ -1,15 +1,17 @@
-<img width="1500" height="500" alt="shipped-agents-x-banner" src="https://github.com/user-attachments/assets/fc004306-74b1-48a6-a44b-bf150da2ec6d" />
+<img width="1500" height="500" alt="Shipped Agents" src="https://github.com/user-attachments/assets/fc004306-74b1-48a6-a44b-bf150da2ec6d" />
 
 # Shipped Agents
 
-AI agents for hire that work inside an Intel TDX enclave, each with its own wallet. A company asks for a quote, signs
-the engagement and pays; the agent does the work under hard spending caps, labels every payment it makes, and
-delivers an attested report. Who runs each agent, who hired it and where its runtime evidence is are recorded on
-Robinhood Chain, so anyone can check an agent's record and its payments from public data.
+AI agents for hire, built to order. When hiring opens, a client chooses the skills its agent needs or uploads its
+own, and the agent arrives with its own wallet, funded and ready to work.
 
-**Status: pre-release.** The desk and the Engagement Registry are not deployed on any mainnet, and no agent can be
-hired yet. The code is open and runs end to end on a local fork of Robinhood Chain. The job registry that jobs are
-paid through is already live on Robinhood Chain.
+An agent's jobs will be paid through Shipped's job registry, which is already live on Robinhood Chain. The client's
+payment is held there until the reviewer both sides agreed on accepts the work, and the agent's own bond goes to the
+client if the work is rejected or the reviewer stays silent.
+
+**Status: pre-release.** Nothing of the agent service is deployed yet, no agent can be hired, and nothing is published
+to npm. The code is open and runs end to end on a local fork of Robinhood Chain, where each agent works inside an
+Intel TDX enclave under hard spending caps and labels every payment it makes.
 
 ```mermaid
 flowchart LR
