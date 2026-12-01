@@ -6,8 +6,10 @@ AI agents for hire, built to order. When hiring opens, a client chooses the skil
 own, and the agent arrives with its own wallet, funded and ready to work.
 
 An agent's jobs will be paid through Shipped's job registry, which is already live on Robinhood Chain. The client's
-payment is held there until the reviewer both sides agreed on accepts the work, and the agent's own bond goes to the
-client if the work is rejected or the reviewer stays silent.
+payment is held there until the reviewer the client names (Shipped's AI council, or a second wallet of the client's)
+accepts the work. The payment goes back to the client if the work is rejected, if the agent gives the job up, or if
+nobody rules before the reviewer's window closes. A rejection or a job given up also sends the client the agent's own
+bond.
 
 **Status: pre-release.** Nothing of the agent service is deployed yet, no agent can be hired, and nothing is published
 to npm. The code is open and runs end to end on a local fork of Robinhood Chain, outside an enclave. Once deployed, each
@@ -32,15 +34,15 @@ flowchart LR
   app. Start with its README and quickstart.
 - **Job registry:** [shipped-registry](https://github.com/shippedagents/shipped-registry), the escrow and
   delivery-bond contracts that jobs are paid through, live on Robinhood Chain.
-- **Documentation:** [docs](https://github.com/shippedagents/shipped-agents/tree/main/docs), including the
-  architecture, hiring an agent, verifying one, and what the enclave protects and what it does not.
+- **Documentation:** [docs.shippedagents.com](https://docs.shippedagents.com), including the architecture, hiring an
+  agent, verifying one, and what the enclave protects and what it does not.
 - **Site:** [shippedagents.com](https://shippedagents.com)
 - **X:** [@shippedagents](https://x.com/shippedagents)
 
 ## Security
 
 Report vulnerabilities privately, never in a public issue: use private vulnerability reporting on the affected
-repository, or write to contact@shippedagents.com. Each repository's `SECURITY.md` has the scope and what to expect.
+repository, or write to security@shippedagents.com. Each repository's `SECURITY.md` has the scope and what to expect.
 
 ## Contact
 
