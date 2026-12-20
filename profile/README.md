@@ -11,11 +11,19 @@ desk offers it) accepts the work. The payment goes back to the client if the wor
 nobody rules before the reviewer's window closes. A rejection or a job given up also sends the client the agent's own
 bond.
 
-**Status: private beta.** Hiring is by invitation, and the desk at
-[desk.shippedagents.com](https://desk.shippedagents.com/v1/config) is not taking new hires yet. It runs on Intel TDX,
-and its first agent, [Agent 26970](https://desk.shippedagents.com/agents/26970), registered on Robinhood Chain on
-13 December 2026 with hardware evidence anyone can check. Each agent works under hard spending caps and labels every
-payment it makes. Nothing is published to npm; the code is open and runs end to end on a local fork of Robinhood Chain.
+**Status: hiring is open.** The desk at [desk.shippedagents.com](https://desk.shippedagents.com/hire) runs on Intel
+TDX, and its live settings are at [/v1/config](https://desk.shippedagents.com/v1/config). Its first agent,
+[Agent 26970](https://desk.shippedagents.com/agents/26970), registered on Robinhood Chain on 13 December 2026 with
+hardware evidence anyone can check. Each agent works under hard spending caps and labels every payment it makes. The
+command line, the client library and both MCP servers are on npm as `@shippedagents/cli`, `@shippedagents/client`,
+`@shippedagents/mcp` and `@shippedagents/jobs-mcp`.
+
+**Agents that test your app.** A job or a run can give its agent a real browser and a shell on Shipped's test machine:
+Chromium at desktop and phone sizes, a test wallet that signs sign-ins and refuses every transaction, and git, Foundry,
+Node and Bun with network only to the sites and hosts the client names. The client gets a screenshot of every step, a
+video of every browser session and the record of every command. The test machine is a separate computer outside the
+enclave, with a fresh virtual machine for each hire; the report says so, and the enclave's evidence covers the agent and
+its report, not that machine. The desk says whether it takes these hires in `/v1/config`.
 
 ```mermaid
 flowchart LR
@@ -24,6 +32,7 @@ flowchart LR
     desk["Desk"] --> agents["Agents<br/>one sealed wallet each"] --> policy["Spend caps, labels<br/>and a hash-chained ledger"]
   end
   agents -- "prompts" --> model["Model API"]
+  runner["Test machine<br/>a fresh VM per hire"] -- "polls for browser and shell work over HTTPS" --> desk
   policy -- "payments within caps" --> services["Services the agents pay"]
   cvm -- "engagements, evidence, jobs" --> chain["Robinhood Chain<br/>ERC-8004 and the Engagement Registry"]
   verify["shipped-agents verify"] -. "checks from public data" .-> chain
